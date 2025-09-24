@@ -8,7 +8,7 @@ $mailCnt = [
     'name_to' => 'Test Inbox',
     'mail_to' => 'deekayel05@gmail.com',
     'subject' => 'PHPMailer test',
-    'body' => 'This is a test from PHPMailer via Gmail (SSL 465).'
+    'body' => 'The email was sent successfully.'
 ];
 
 $ObjSendMail->Send_Mail($conf, $mailCnt);
